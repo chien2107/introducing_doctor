@@ -1,0 +1,43 @@
+body{
+    background-color: #fff7ed;
+}
+h1{
+    background-color: #fde68a;
+    font-family: cursive;
+    color: #92400e;
+    text-align: center;
+}
+.menu{
+    text-align: center;
+    background-color: #fed7aa;
+}
+a{
+    text-decoration: none;
+    color: #92400e;
+    font-family: cursive;
+}
+.image{
+    text-align: center;
+}
+h2{
+    color: #92400e;
+}
+.main1{
+    background-color: white;
+    font-family: cursive;
+}
+.main2{
+    background-color: white;
+    font-family: cursive;
+    
+}
+.main3{
+    font-family: cursive;
+    background-color: white;
+}
+.main4{
+    background-color: #78350f;
+    text-align: center;
+    color: white;
+    font-family: cursive;
+}
